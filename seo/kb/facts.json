@@ -1,0 +1,38 @@
+{
+  "site": "Travel Insure",
+  "reviewed": "2026-01-15",
+  "type": "editorial estimate",
+  "facts": [
+    {
+      "id": "plans-count",
+      "value": 8,
+      "label": "Plans in comparison dataset",
+      "source": "js/insurance-data.js"
+    },
+    {
+      "id": "worldnomads-medical",
+      "value": 100000,
+      "label": "World Nomads Explorer medical cap (USD)",
+      "source": "https://www.worldnomads.com/"
+    },
+    {
+      "id": "allianz-deductible",
+      "value": 50,
+      "label": "Allianz Classic deductible (USD)",
+      "source": "https://www.allianztravelinsurance.com/"
+    },
+    {
+      "id": "heymondo-deductible",
+      "value": 0,
+      "label": "Heymondo Premium deductible (USD)",
+      "source": "https://heymondo.com/"
+    },
+    {
+      "id": "schengen-medical",
+      "value": 30000,
+      "label": "Common Schengen medical cover expectation (EUR)",
+      "source": "https://home-affairs.ec.europa.eu/"
+    }
+  ],
+  "usage": "Every comparison card derives from these reviewed records. Verify with the provider before buying."
+}

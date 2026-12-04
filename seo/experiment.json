@@ -1,0 +1,15 @@
+{
+  "site": "50_4_Travel_Insurance_Tool",
+  "strategy": "proof-kb",
+  "source": "https://mp.weixin.qq.com/s/q9brNUDwT0eoBlARdr7F7g",
+  "applied": "2026-12-04",
+  "rules": [
+    "Publish a fact KB with dated source cards",
+    "Link every page to the evidence page",
+    "Use cited figures instead of generic claims"
+  ],
+  "counts": {
+    "pages_linked": 47,
+    "facts": 5
+  }
+}
