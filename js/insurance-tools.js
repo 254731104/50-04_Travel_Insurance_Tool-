@@ -41,7 +41,8 @@
           '<td class="py-3 px-2 text-right">' + money(q.plan.medical) + '</td>' +
           '<td class="py-3 px-2 text-right">' + money(q.plan.deductible) + '</td>' +
           '<td class="py-3 px-2 text-right">' + q.score + '</td>' +
-          '<td class="py-3 px-2 text-xs">' + (q.missing.length ? q.missing.join(', ') : 'All selected') + '</td>' +
+          '<td class="py-3 px-2 text-xs">' + (q.missing.length ? q.missing.join(', ') : 'All selected') +
+          (q.eligible ? '' : ' · exceeds ' + q.plan.maxDays + ' days') + '</td>' +
           '<td class="py-3 px-2 text-right"><a class="text-brand hover:underline" target="_blank" rel="noopener nofollow" href="' + q.plan.url + '">Visit</a></td>';
         body.appendChild(tr);
       });

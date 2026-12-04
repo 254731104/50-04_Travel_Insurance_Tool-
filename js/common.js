@@ -7,7 +7,7 @@
   function systemDark() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }
   function applyTheme(dark) {
     document.documentElement.classList.toggle('dark', !!dark);
-    document.body.classList.toggle('dark', !!dark);
+    if (document.body) document.body.classList.toggle('dark', !!dark);
     document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
     document.querySelectorAll('[id*="dark" i], [id*="theme" i], #darkBtn, #darkModeToggle').forEach(function (b) {
       if (!b || b.dataset.themeBound) return;
@@ -28,9 +28,10 @@
     if (t && !t.dataset.themeClick) { t.dataset.themeClick = '1'; ev.preventDefault(); window.toggleDark(); }
   });
   if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-      if (!readTheme()) applyTheme(e.matches);
-    });
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    var onSchemeChange = function (e) { if (!readTheme()) applyTheme(e.matches); };
+    if (mq.addEventListener) mq.addEventListener('change', onSchemeChange);
+    else if (mq.addListener) mq.addListener(onSchemeChange);
   }
 
   var style = document.createElement('style');

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://travelinsurecompare.pages.dev/sitemap.xml
+Sitemap: https://travel-insurance-tool.pages.dev/sitemap.xml

@@ -61,7 +61,7 @@
     var missing = needs.filter(function (n) { return plan.covers.indexOf(n) === -1; });
     var base = plan.daily * days * region.factor * ageFactor(p.age) * purpose.factor * travellers;
     var price = Math.round(base * 100) / 100;
-    var perDay = Math.round(base / days * 100) / 100;
+    var perDay = Math.round(base / (days * travellers) * 100) / 100;
     var score = 60 + needs.length * 5 - missing.length * 12 + Math.min(15, plan.medical / 50000);
     if (p.budget && price > Number(p.budget)) score -= 15;
     if (days > plan.maxDays) score -= 25;
